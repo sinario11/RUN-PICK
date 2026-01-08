@@ -1,0 +1,8 @@
+
+{
+  "name": "RunPick",
+  "description": "Premium AI running companion with multi-ghost competition and road-snapped course generation.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
